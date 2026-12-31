@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "deploymentProvider": "vercel",
+  "deploymentMode": "independent",
+  "sites": [
+    {
+      "id": "epic",
+      "directory": "sites/epic-storefront",
+      "projectName": "acc-epic-storefront-preview",
+      "framework": "Next.js",
+      "packageManager": "npm",
+      "installCommand": "npm ci",
+      "buildCommand": "npm run build",
+      "requiredEnvironmentVariables": [],
+      "status": "pending",
+      "deploymentUrl": null
+    },
+    {
+      "id": "medusa",
+      "directory": "sites/medusa-storefront",
+      "projectName": "acc-medusa-storefront-preview",
+      "framework": "Next.js",
+      "packageManager": "yarn",
+      "installCommand": "yarn install --immutable",
+      "buildCommand": "yarn build",
+      "requiredEnvironmentVariables": [
+        "MEDUSA_BACKEND_URL",
+        "NEXT_PUBLIC_MEDUSA_PUBLISHABLE_KEY",
+        "NEXT_PUBLIC_BASE_URL",
+        "NEXT_PUBLIC_DEFAULT_REGION"
+      ],
+      "status": "pending",
+      "deploymentUrl": null
+    },
+    {
+      "id": "hydrogen",
+      "directory": "sites/hydrogen-storefront",
+      "projectName": "acc-hydrogen-storefront-preview",
+      "framework": "Shopify Hydrogen React Router template",
+      "packageManager": "pnpm",
+      "installCommand": "pnpm install --frozen-lockfile",
+      "buildCommand": "pnpm --filter @shopify/hydrogen-template-react-router... build",
+      "requiredEnvironmentVariables": [],
+      "status": "pending",
+      "deploymentUrl": null
+    },
+    {
+      "id": "saleor",
+      "directory": "sites/saleor-storefront",
+      "projectName": "acc-saleor-storefront-preview",
+      "framework": "Next.js",
+      "packageManager": "pnpm",
+      "installCommand": "pnpm install --frozen-lockfile",
+      "buildCommand": "pnpm run build",
+      "requiredEnvironmentVariables": [
+        "NEXT_PUBLIC_SALEOR_API_URL",
+        "NEXT_PUBLIC_DEFAULT_CHANNEL"
+      ],
+      "status": "pending",
+      "deploymentUrl": null
+    },
+    {
+      "id": "nextshopkit",
+      "directory": "sites/nextshopkit-storefront",
+      "projectName": "acc-nextshopkit-storefront-preview",
+      "framework": "Next.js",
+      "packageManager": "npm",
+      "installCommand": "npm ci",
+      "buildCommand": "npm run build",
+      "requiredEnvironmentVariables": [
+        "NEXT_PUBLIC_SHOPIFY_ACCESS_TOKEN",
+        "NEXT_PUBLIC_SHOPIFY_STORE_DOMAIN"
+      ],
+      "status": "pending",
+      "deploymentUrl": null
+    }
+  ]
+}

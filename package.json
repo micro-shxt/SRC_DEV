@@ -1,0 +1,20 @@
+{
+  "name": "src-dev-deployment-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "inspect": "node scripts/inspect.mjs",
+    "check:auth": "node scripts/check-auth.mjs",
+    "check:sites": "node scripts/check-sites.mjs",
+    "deploy:epic": "node scripts/deploy-site.mjs epic",
+    "deploy:medusa": "node scripts/deploy-site.mjs medusa",
+    "deploy:hydrogen": "node scripts/deploy-site.mjs hydrogen",
+    "deploy:saleor": "node scripts/deploy-site.mjs saleor",
+    "deploy:nextshopkit": "node scripts/deploy-site.mjs nextshopkit",
+    "deploy:all": "node scripts/deploy-all.mjs"
+  },
+  "devDependencies": {
+    "vercel": "69.12.0"
+  }
+}

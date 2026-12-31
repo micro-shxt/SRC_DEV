@@ -1,0 +1,23 @@
+# Secret environment files
+.env
+.env.*
+!.env.example
+!.env*.example
+!.env.template
+
+# Vercel and deployment local state
+.vercel/
+*.log
+deployment-results/*.log
+
+# Dependencies and build outputs
+node_modules/
+.next/
+dist/
+build/
+out/
+
+# Extraction and temporary state
+.tmp-extract/
+*.tmp
+.DS_Store
